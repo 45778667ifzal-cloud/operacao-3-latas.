@@ -1,0 +1,13 @@
+OPERAÇÃO 3 LATAS — versão 2
+
+Para jogar pela internet com amigos, é necessário hospedar o servidor Node.js. Apenas enviar o HTML para Netlify ou abrir o ZIP não cria salas online.
+
+1. Extraia o ZIP e publique os arquivos da pasta tres-latas-v2 em um repositório GitHub (server.js e package.json na raiz, pasta public junto).
+2. Em uma hospedagem com Node.js, como Render, crie um Web Service a partir do repositório.
+3. Comando de build: npm install. Comando de start: npm start. Node 18 ou superior.
+4. Abra o endereço HTTPS público fornecido pela hospedagem. Deve aparecer 'Servidor online conectado!'.
+5. Clique em Criar sala online e envie o código e o endereço do jogo aos amigos. Eles digitam o código e clicam Entrar. Até 3 jogadores.
+
+Teste local: instale Node.js 18+, abra terminal nesta pasta e execute npm start. Abra http://localhost:3000 no computador. Para outros aparelhos na mesma rede, use o IP local do computador e a porta 3000 (se o firewall permitir).
+
+Controles: setas/WASD e E para pegar; no celular use os botões na tela. Salas ficam na memória e são perdidas ao reiniciar o servidor. Use apenas uma instância do servidor.
